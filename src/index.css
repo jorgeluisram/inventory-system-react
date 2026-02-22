@@ -67,3 +67,17 @@ html, body, #root {
   height: 100%;
   margin: 0;
 }
+
+/* ===== Sidebar ===== */
+.sidebar-logo {
+  height: 40px;
+  margin: 16px;
+  display: block;
+}
+
+/* Logo pequeño cuando colapsa */
+.sidebar-logo-small {
+  height: 30px;
+  margin: 10px auto;
+  display: block;
+}

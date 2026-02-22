@@ -1,48 +1,48 @@
-import { Table } from "antd";
-import type { Product } from "../data/products";
+import { Table } from 'antd';
 
-interface Props{
-
- products:Product[];
-
+export interface Product {
+  id: number;
+  name: string;
+  price: number;
+  stock: number;
 }
 
-const ProductTable = ({products}:Props)=>{
-
- const columns = [
-
- {
-   title:"ID",
-   dataIndex:"id"
- },
-
- {
-   title:"Producto",
-   dataIndex:"nombre"
- },
-
- {
-   title:"Stock",
-   dataIndex:"stock"
- },
-
- {
-   title:"Precio",
-   dataIndex:"precio"
- }
-
- ];
-
- return(
-
- <Table
- columns={columns}
- dataSource={products}
- rowKey="id"
- />
-
- );
-
+interface ProductTableProps {
+  products: Product[];
 }
+
+const ProductTable = ({ products }: ProductTableProps) => {
+
+  const columns = [
+    {
+      title: 'ID',
+      dataIndex: 'id',
+      key: 'id',
+    },
+    {
+      title: 'Nombre',
+      dataIndex: 'name',
+      key: 'name',
+    },
+    {
+      title: 'Precio',
+      dataIndex: 'price',
+      key: 'price',
+    },
+    {
+      title: 'Stock',
+      dataIndex: 'stock',
+      key: 'stock',
+    },
+  ];
+
+  return (
+    <Table
+      dataSource={products}
+      columns={columns}
+      rowKey="id"
+    />
+  );
+};
 
 export default ProductTable;

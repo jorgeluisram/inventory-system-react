@@ -1,33 +1,17 @@
-import { useState } from "react";
-import { Button } from "antd";
-import ProductTable from "../../components/ProductTable";
-import { productsData } from "../../data/products";
-import type { Product } from "../../data/products";
-const InventoryPage = () => {
+import Layout from "../../components/Layout/layout";
 
-  const [products, setProducts] = useState<Product[]>(productsData);
+const CategoriesPage = ()=>{
 
-  return (
+return(
 
-    <div style={{padding:"20px"}}>
+<Layout>
 
-      <h2>Inventario</h2>
+<h2>Productos</h2>
 
-      <Button
-        type="primary"
-        style={{marginBottom:"15px"}}
-      >
-        Nuevo Producto
-      </Button>
+</Layout>
 
-      <ProductTable
-        products={products}
-      />
+)
 
-    </div>
+}
 
-  );
-
-};
-
-export default InventoryPage;
+export default CategoriesPage;
